@@ -61,4 +61,6 @@ Orders will be saved to a file and show a date and time, and staff will use a wi
 | Member | The part they build first |
 |--------|---------------------------|
 | Abdul Makishti | Size, MenuItem, Drink and Dish |
-| Daniel Rami | Order, Restaurant and the console |
+| Daniel Rami | Order, Restaurant and the console | 
+
+
