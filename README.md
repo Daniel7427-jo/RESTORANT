@@ -3,7 +3,6 @@
 A console program for a small restaurant. You can see the menu, add your own
 items to it, start orders for customers, add and remove items, and print a bill.
 
-
 ## How to run
 
 You need Java 8 or newer.
